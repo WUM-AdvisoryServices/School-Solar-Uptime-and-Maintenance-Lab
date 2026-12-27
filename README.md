@@ -27,3 +27,14 @@ Each 41-second clip uses a fictional school example, knowledge check and next ac
 Enroll only schools with an existing installation and an identified asset owner or responsible department. Confirm the approved service-provider route, site rules and emergency contacts. Observe priority services from ordinary approved school areas. Refer technical work, electrical hazards and equipment changes to the responsible owner and qualified personnel.
 
 [Official and technical references](REFERENCES.md) · [WUM project portfolio](https://wum-advisory.vercel.app/#/projects)
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FSchool-Solar-Uptime-and-Maintenance-Lab%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FSchool-Solar-Uptime-and-Maintenance-Lab%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning categories and sources are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.
